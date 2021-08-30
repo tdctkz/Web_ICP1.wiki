@@ -1,11 +1,13 @@
 Welcome to the Web_ICP1 wiki!
 
-WebStorm 
+1. Show that you have WebStorm installed on your machine
+
 Proof of installation
 ![](https://github.com/tdctkz/Web_ICP1/blob/main/documents/WebStorm1.png) 
 ![](https://github.com/tdctkz/Web_ICP1/blob/main/documents/Webstorm2.png) 
 
-GITHUB
+2.Create a GitHubaccount. Create a repository in remote GitHub. Clone it to the local machine. Create 2 (Source and Documentation) directories in local GitHub
+
 Account: tdctkz (Toan Chu)
 Proof of GitHub account and the creation of the “ICP1” repository and Creation (Source and Documentation) directories in local GitHub  
 
