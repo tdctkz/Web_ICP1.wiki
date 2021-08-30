@@ -3,7 +3,7 @@ Welcome to the Web_ICP1 wiki!
 WebStorm 
 Proof of installation
 ![](https://github.com/tdctkz/Web_ICP1/blob/main/documents/WebStorm1.png) 
-![](https://github.com/tdctkz/Web_ICP1/blob/main/documents/WebStorm2.png) 
+![](https://github.com/tdctkz/Web_ICP1/blob/main/documents/Webstorm2.png) 
 
 GITHUB
 Account: tdctkz (Toan Chu)
@@ -27,4 +27,6 @@ The following actions are described the following screenshots.
 ![](https://github.com/tdctkz/Web_ICP1/blob/main/documents/github_sync6.png)
 ![](https://github.com/tdctkz/Web_ICP1/blob/main/documents/github_sync7.png)
 ![](https://github.com/tdctkz/Web_ICP1/blob/main/documents/github_sync8.png)
+
+Screenshot of my writing about repository in README.MD file
 ![](https://github.com/tdctkz/Web_ICP1/blob/main/documents/github_sync9.png)
