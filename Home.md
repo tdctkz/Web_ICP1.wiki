@@ -9,6 +9,7 @@ Proof of installation
 2.Create a GitHubaccount. Create a repository in remote GitHub. Clone it to the local machine. Create 2 (Source and Documentation) directories in local GitHub
 
 Account: tdctkz (Toan Chu)
+
 Proof of GitHub account and the creation of the “ICP1” repository and Creation (Source and Documentation) directories in local GitHub  
 
 ![](https://github.com/tdctkz/Web_ICP1/blob/main/documents/gitHub_creation1.png)
