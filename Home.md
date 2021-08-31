@@ -51,7 +51,7 @@ Here is a sample pull request from 'new branch' to 'main':
 
 8.Create an issue and describe your pull request 
 Here is a sample issue that describe this pull request:
-https://github.com/tdctkz/Web_ICP1/blob/main/documents/issue.png
+![](https://github.com/tdctkz/Web_ICP1/blob/main/documents/issue.png)
 
 9.Sync both local repositories with the source and documentation folders with the remote repository
 
