@@ -58,6 +58,10 @@ Here is a sample issue that describe this pull request:
 
 9.Sync both local repositories with the source and documentation folders with the remote repository
 
+![](https://github.com/tdctkz/Web_ICP1/blob/main/documents/sync1.png)
+
+![](https://github.com/tdctkz/Web_ICP1/blob/main/documents/sync2.png)
+
 10.Fork any existing repository (Ex: https://github.com/angular/angular)
 
 ![](https://github.com/tdctkz/Web_ICP1/blob/main/documents/fork.png)
