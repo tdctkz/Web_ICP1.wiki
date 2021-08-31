@@ -40,3 +40,9 @@ Screenshot of my writing about repository in README.MD file
 
 6. Create a wiki page for your first ICP(Web_ICP1) and explain what you did in your first ICP (use the screenshots took in step3)
 Here is the link: https://github.com/tdctkz/Web_ICP1/wiki
+
+7.Create a branch for your repo and make a pull request
+
+8.Create an issue and describe your pull request 
+9.Sync both local repositories with the source and documentation folders with the remote repository
+10.Fork any existing repository (Ex: https://github.com/angular/angular)
