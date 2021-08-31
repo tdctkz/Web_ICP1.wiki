@@ -37,3 +37,6 @@ Copied this file to the Documentation directory and created an index.html file i
 5.Write about your repository in README.MD file
 Screenshot of my writing about repository in README.MD file
 ![](https://github.com/tdctkz/Web_ICP1/blob/main/documents/github_sync9.png)
+
+6. Create a wiki page for your first ICP(Web_ICP1) and explain what you did in your first ICP (use the screenshots took in step3)
+Here is the link: 
