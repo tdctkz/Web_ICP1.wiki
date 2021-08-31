@@ -42,7 +42,17 @@ Screenshot of my writing about repository in README.MD file
 Here is the link: https://github.com/tdctkz/Web_ICP1/wiki
 
 7.Create a branch for your repo and make a pull request
+I created a branch called 'new branch':
+![](https://github.com/tdctkz/Web_ICP1/blob/main/documents/branch1.png)
+
+Here is a sample pull request from 'new branch' to 'main':
+![](https://github.com/tdctkz/Web_ICP1/blob/main/documents/pull_request1.png)
+![](https://github.com/tdctkz/Web_ICP1/blob/main/documents/pull_request2.png)
 
 8.Create an issue and describe your pull request 
+Here is a sample issue that describe this pull request:
+https://github.com/tdctkz/Web_ICP1/blob/main/documents/issue.png
+
 9.Sync both local repositories with the source and documentation folders with the remote repository
+
 10.Fork any existing repository (Ex: https://github.com/angular/angular)
