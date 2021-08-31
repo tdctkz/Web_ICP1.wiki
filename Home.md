@@ -15,20 +15,24 @@ Proof of GitHub account and the creation of the “ICP1” repository and Creati
 ![](https://github.com/tdctkz/Web_ICP1/blob/main/documents/gitHub_creation2.png) 
 ![](https://github.com/tdctkz/Web_ICP1/blob/main/documents/github_creation3.png)
 
-The following actions are described the following screenshots.
-•	Cloning the GitHub repository to my local machine
-•	Created a Web_ICP1 directory with a Documentation and Source subdirectories
-•	Copied this file to the Documentation directory and created an index.html file in the Source directory
+
+Cloning the GitHub repository to my local machine
 ![](https://github.com/tdctkz/Web_ICP1/blob/main/documents/github_clone1.png)
 ![](https://github.com/tdctkz/Web_ICP1/blob/main/documents/github_clone2.png)
+
+3.Take screenshots of a repository creation and put them in the documentation folder in the local repository, and sync it to the remote repository
 ![](https://github.com/tdctkz/Web_ICP1/blob/main/documents/github_sync1.png)
 ![](https://github.com/tdctkz/Web_ICP1/blob/main/documents/github_sync2.png)
 ![](https://github.com/tdctkz/Web_ICP1/blob/main/documents/github_sync3.png)
+
+4.Create an HTML document named "index.html" and place it in the source folder
+Copied this file to the Documentation directory and created an index.html file in the Source directory
 ![](https://github.com/tdctkz/Web_ICP1/blob/main/documents/github_sync4.png)
 ![](https://github.com/tdctkz/Web_ICP1/blob/main/documents/github_sync5.png)
 ![](https://github.com/tdctkz/Web_ICP1/blob/main/documents/github_sync6.png)
 ![](https://github.com/tdctkz/Web_ICP1/blob/main/documents/github_sync7.png)
 ![](https://github.com/tdctkz/Web_ICP1/blob/main/documents/github_sync8.png)
 
+5.Write about your repository in README.MD file
 Screenshot of my writing about repository in README.MD file
 ![](https://github.com/tdctkz/Web_ICP1/blob/main/documents/github_sync9.png)
